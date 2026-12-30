@@ -12,7 +12,7 @@
   <img src="assets/typing-dark.svg" width="100%" alt="student, web and app developer. I design it, then I build it." />
 </picture>
 
-<a href="https://koushik-gopathi.vercel.app"><img src="https://img.shields.io/badge/Portfolio-EB1926?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/gopathi-koushik-48844631a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="mailto:g.koushikvarma724@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> <img src="https://komarev.com/ghpvc/?username=Koushik-Gopathi&color=eb1926&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
+<a href="https://koushikgopathi.in"><img src="https://img.shields.io/badge/Portfolio-EB1926?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/gopathi-koushik-48844631a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="mailto:g.koushikvarma724@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> <img src="https://komarev.com/ghpvc/?username=Koushik-Gopathi&color=eb1926&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
@@ -27,7 +27,7 @@
 Hi, I'm **Koushik**, a B.Tech student who builds web and mobile apps end to end, and designs the interfaces that sit on top of them.
 
 - Currently building **GhostMesh**
-- Portfolio: **[koushik-gopathi.vercel.app](https://koushik-gopathi.vercel.app)**
+- Portfolio: **[koushikgopathi.in](https://koushikgopathi.in)**
 - Learning **React Native, Go and system design**
 - Fun fact: my voice assistant is called **Karen**, and she actually listens
 
@@ -138,7 +138,7 @@ Hi, I'm **Koushik**, a B.Tech student who builds web and mobile apps end to end,
 | AmbyoAI | private repo | Flutter · on-device AI · offline voice |
 | [GuardianMesh](https://github.com/Koushik-Gopathi/gaurdianmesh-threat-detection) | [dashboard](https://gaurdianmesh-threat-detection.onrender.com/dashboard) | TypeScript · React |
 | [Karen](https://github.com/Koushik-Gopathi/ANVI-AI-personal-Assistant-) | — | Python · Flutter · Groq · Deepgram |
-| [Portfolio](https://github.com/Koushik-Gopathi/latest-portfolio) | [koushik-gopathi.vercel.app](https://koushik-gopathi.vercel.app) | Next.js · Tailwind · Framer Motion |
+| [Portfolio](https://github.com/Koushik-Gopathi/latest-portfolio) | [koushikgopathi.in](https://koushikgopathi.in) | Next.js · Tailwind · Framer Motion |
 
 <br />
 
